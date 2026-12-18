@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: emotioncompass-live
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
