@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+backups/
+*.backup
+*.backup-*
+
+public/videos/*
+!public/videos/emotioncompass-film-new-sound.mp4
