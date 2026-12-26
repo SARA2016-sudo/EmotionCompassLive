@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "concurrently \"node server.js\" \"vite --host 0.0.0.0\"",
+    "dev": "concurrently \"node server.individual.cjs\" \"vite --host 0.0.0.0\"",
     "build": "vite build",
-    "start": "node server.js",
+    "start": "node server.individual.cjs",
     "postinstall": "vite build"
   },
   "dependencies": {

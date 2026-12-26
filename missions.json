@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "title": "THE ANGRY CLIENT",
+    "sourceIndex": 0,
+    "initialChoices": [
+      "Se défendre immédiatement et expliquer pourquoi le client a tort",
+      "Promettre une réparation immédiate sans vérifier sa faisabilité",
+      "Écouter le client et reconnaître sincèrement son mécontentement",
+      "Ignorer sa colère et transférer directement le dossier"
+    ],
+    "twist": "Le client publie une vidéo de sa plainte sur les réseaux sociaux. Plusieurs autres clients commencent à réagir.",
+    "finalChoices": [
+      "Répondre publiquement en accusant le client de déformer la vérité",
+      "Publier une réponse transparente, reconnaître le problème et proposer un contact direct",
+      "Supprimer les commentaires négatifs sans répondre",
+      "Promettre publiquement une indemnisation sans vérifier les possibilités"
+    ],
+    "correctInitial": 2,
+    "correctFinal": 1,
+    "explanation": "L’écoute active doit être suivie d’une communication transparente. Il faut reconnaître le problème, protéger la confiance et proposer une solution réaliste.",
+    "initialScores": [
+      10,
+      15,
+      40,
+      0
+    ],
+    "finalScores": [
+      0,
+      50,
+      0,
+      20
+    ],
+    "context": "RELATION CLIENT · GESTION DE CONFLIT",
+    "situation": "Tu travailles dans une entreprise qui fournit un service à des clients. Un client arrive très mécontent : il affirme que le service reçu ne correspond pas à ce qui lui avait été promis. Il hausse le ton, interrompt tes explications et exige une solution immédiate. Plusieurs collègues observent la scène. Tu dois réagir sans aggraver le conflit.",
+    "objective": "Comprendre la colère du client, gérer tes émotions et choisir une réponse professionnelle qui permette de rétablir la confiance."
+  },
+  {
+    "id": 2,
+    "title": "THE SILENT EMPLOYEE",
+    "sourceIndex": 3,
+    "initialChoices": [
+      "L’inviter à partager son avis dans un cadre respectueux",
+      "L’obliger à parler devant toute l’équipe",
+      "Continuer la réunion sans tenir compte de son silence",
+      "Demander aux autres de décider à sa place"
+    ],
+    "twist": "Vous découvrez que ses dernières propositions ont été ridiculisées par certains collègues.",
+    "finalChoices": [
+      "Lui demander de prouver immédiatement sa valeur devant tout le monde",
+      "Ignorer les moqueries pour éviter un conflit",
+      "Lui conseiller de ne plus proposer d’idées en réunion",
+      "Intervenir contre les moqueries et lui proposer un espace de parole sécurisant"
+    ],
+    "correctInitial": 0,
+    "correctFinal": 3,
+    "explanation": "La sécurité psychologique est indispensable. Il faut intervenir face aux moqueries et permettre à chacun de s’exprimer sans peur du jugement.",
+    "initialScores": [
+      40,
+      0,
+      10,
+      15
+    ],
+    "finalScores": [
+      0,
+      10,
+      0,
+      50
+    ],
+    "context": "TRAVAIL D'ÉQUIPE · EMPATHIE",
+    "situation": "Pendant une réunion importante, toute l'équipe partage ses idées pour préparer un nouveau projet. Pourtant, l'un de tes collègues reste silencieux depuis le début. Il évite les regards et ne participe pas à la discussion, alors qu'il possède une expérience utile au projet. Le responsable commence à s'impatienter et la réunion avance sans lui.",
+    "objective": "Comprendre les raisons possibles de son silence et créer les conditions nécessaires pour qu'il puisse s'exprimer librement."
+  },
+  {
+    "id": 3,
+    "title": "THE FAILED LAUNCH",
+    "sourceIndex": 10,
+    "initialChoices": [
+      "Chercher immédiatement un responsable à sanctionner",
+      "Cacher l’échec aux clients",
+      "Attendre que le responsable décide seul",
+      "Reconnaître le problème et organiser un plan d’action collectif"
+    ],
+    "twist": "Un client annonce qu’il envisage de mettre fin à son partenariat avec votre entreprise.",
+    "finalChoices": [
+      "Contacter rapidement le client, reconnaître l’échec et présenter un plan de correction réaliste",
+      "Lui garantir que le problème ne se reproduira jamais sans avoir vérifié",
+      "Éviter le client jusqu’à ce que la situation se calme",
+      "Accuser publiquement un collègue pour sauver la réputation de l’entreprise"
+    ],
+    "correctInitial": 3,
+    "correctFinal": 0,
+    "explanation": "Une crise exige de la transparence, une communication rapide et un plan d’action crédible. Les accusations aggravent la situation.",
+    "initialScores": [
+      0,
+      0,
+      15,
+      40
+    ],
+    "finalScores": [
+      50,
+      15,
+      0,
+      0
+    ],
+    "context": "GESTION DE CRISE · COOPÉRATION",
+    "situation": "Tu fais partie d'une équipe chargée de mettre en production une nouvelle solution informatique. Le lancement vient d'échouer : plusieurs fonctionnalités ne fonctionnent pas et les utilisateurs rencontrent des problèmes. La pression monte, les membres de l'équipe commencent à se rejeter la responsabilité et le responsable attend une réaction rapide.",
+    "objective": "Gérer la pression, éviter les accusations et construire une réponse collective face à l'échec."
+  },
+  {
+    "id": 4,
+    "title": "THE MANAGER’S CHALLENGE",
+    "sourceIndex": 8,
+    "initialChoices": [
+      "Répondre par une critique personnelle",
+      "Présenter calmement les faits et demander un échange constructif",
+      "Accepter toutes les remarques même si elles sont injustes",
+      "Quitter la réunion sans explication"
+    ],
+    "twist": "Votre manager vous demande de justifier votre travail immédiatement devant vos collègues.",
+    "finalChoices": [
+      "Répondre agressivement pour montrer que vous n’acceptez pas la critique",
+      "Inventer des résultats pour défendre votre travail",
+      "Expliquer les faits avec calme, présenter des éléments concrets et proposer un échange",
+      "Garder le silence et accepter une accusation injustifiée"
+    ],
+    "correctInitial": 1,
+    "correctFinal": 2,
+    "explanation": "L’assertivité consiste à défendre son point de vue avec des faits, du calme et du respect, même sous pression.",
+    "initialScores": [
+      0,
+      40,
+      15,
+      0
+    ],
+    "finalScores": [
+      0,
+      0,
+      50,
+      15
+    ],
+    "context": "RELATION MANAGÉRIALE · ASSERTIVITÉ",
+    "situation": "Lors d'une réunion d'équipe, ton manager critique ton travail. Il estime que tes résultats ne sont pas suffisants et remet en question certaines de tes décisions. Tu considères pourtant avoir respecté les consignes et fourni les efforts nécessaires. Tu ressens de la frustration, mais tu dois répondre devant tes collègues.",
+    "objective": "Défendre ton point de vue avec calme, exprimer ton désaccord et préserver une relation professionnelle constructive."
+  },
+  {
+    "id": 5,
+    "title": "THE TRUST TEST",
+    "sourceIndex": 7,
+    "initialChoices": [
+      "Accuser uniquement le collègue qui a oublié la tâche",
+      "Faire comme si rien ne s’était passé",
+      "Clarifier les responsabilités et établir un nouvel accord",
+      "Retirer définitivement toutes ses responsabilités"
+    ],
+    "twist": "Vous découvrez que l’oubli vient d’une consigne contradictoire donnée par deux responsables.",
+    "finalChoices": [
+      "Continuer à accuser le collègue malgré les nouvelles informations",
+      "Réunir les responsables, clarifier les consignes et définir un accord commun",
+      "Choisir arbitrairement une consigne et ignorer l’autre responsable",
+      "Ne plus confier aucune tâche à personne"
+    ],
+    "correctInitial": 2,
+    "correctFinal": 1,
+    "explanation": "La confiance repose sur la transparence et la clarification des responsabilités. Il faut résoudre la contradiction à sa source.",
+    "initialScores": [
+      0,
+      10,
+      40,
+      15
+    ],
+    "finalScores": [
+      0,
+      50,
+      10,
+      15
+    ],
+    "context": "CONFIANCE · RESPONSABILITÉS PARTAGÉES",
+    "situation": "Tu travailles sur un projet collectif avec plusieurs collègues. Une tâche importante n'a pas été réalisée dans les délais. Un membre de l'équipe est immédiatement accusé d'avoir oublié sa responsabilité. La confiance commence à disparaître et les échanges deviennent tendus. Pourtant, le projet doit continuer et l'équipe doit trouver une solution.",
+    "objective": "Éviter les jugements précipités, clarifier les responsabilités et reconstruire un accord de travail fiable."
+  },
+  {
+    "id": 6,
+    "title": "THE LAST DECISION",
+    "sourceIndex": 14,
+    "initialChoices": [
+      "Garder les informations pour obtenir un avantage individuel",
+      "Partager les informations, écouter chaque personne et construire une solution commune",
+      "Laisser une seule personne décider pour tout le monde",
+      "Agir immédiatement sans vérifier les informations disponibles"
+    ],
+    "twist": "Le système révèle que chaque participant possède une information différente. Personne ne peut résoudre la crise seul.",
+    "finalChoices": [
+      "Conserver son information pour obtenir le meilleur résultat personnel",
+      "Attendre qu’une seule personne trouve toute la solution",
+      "Prendre une décision immédiate sans consulter les autres",
+      "Partager les informations, écouter les autres et construire une réponse commune"
+    ],
+    "correctInitial": 1,
+    "correctFinal": 3,
+    "explanation": "L’intelligence émotionnelle combine écoute, empathie, maîtrise de soi et coopération. La réussite dépend du partage des informations.",
+    "initialScores": [
+      0,
+      40,
+      15,
+      10
+    ],
+    "finalScores": [
+      0,
+      10,
+      0,
+      50
+    ],
+    "context": "DÉCISION COLLECTIVE · INTELLIGENCE ÉMOTIONNELLE",
+    "situation": "Ton équipe doit résoudre une crise qui menace un projet important. Le temps est limité et chaque membre possède des informations différentes. Certaines personnes veulent décider immédiatement, d'autres hésitent et la tension augmente. Aucune personne ne dispose, à elle seule, de toutes les informations nécessaires.",
+    "objective": "Maîtriser la pression, écouter les autres et construire une décision collective en partageant les informations."
+  }
+]
